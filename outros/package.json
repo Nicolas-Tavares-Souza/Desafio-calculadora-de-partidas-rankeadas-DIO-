@@ -1,0 +1,23 @@
+{
+  "name": "desafio-calculadora-de-partidas-rankeadas-dio-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicolas-Tavares-Souza/Desafio-calculadora-de-partidas-rankeadas-DIO-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nicolas-Tavares-Souza/Desafio-calculadora-de-partidas-rankeadas-DIO-/issues"
+  },
+  "homepage": "https://github.com/Nicolas-Tavares-Souza/Desafio-calculadora-de-partidas-rankeadas-DIO-#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
